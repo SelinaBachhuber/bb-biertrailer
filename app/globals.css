@@ -629,13 +629,8 @@ h3 {
 }
 
 .gallery-card img {
-  object-fit: cover;
-  object-position: center;
-  transition: transform 350ms ease;
-}
-
-.gallery-card:hover img {
-  transform: scale(1.04);
+  object-fit: contain;
+  background: #171717;
 }
 
 .gallery-card figcaption {
