@@ -8,5 +8,6 @@ export default defineConfig([
   globalIgnores([
     '.next/**',
     'node_modules/**',
+    'docs/**',
   ]),
 ]);

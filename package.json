@@ -5,7 +5,7 @@
   "description": "Website für die Vermietung eines mobilen Biertrailers und von Ausschankleistungen.",
   "scripts": {
     "dev": "next dev",
-    "build": "next build",
+    "build": "next build && node scripts/move-static-export.mjs",
     "start": "next start",
     "lint": "eslint ."
   },
