@@ -27,6 +27,7 @@ if (!fs.existsSync(exportDirectory) || !fs.statSync(exportDirectory).isDirectory
   throw new Error('Next.js static export directory "out" was not created.');
 }
 
+fs.writeFileSync(path.join(exportDirectory, '.nojekyll'), '');
 fs.rmSync(docsDirectory, { recursive: true, force: true });
 
 for (const generatedPath of generatedPaths) {
