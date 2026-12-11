@@ -16,6 +16,7 @@ pnpm-debug.log*
 .DS_Store
 
 # Static export generated in the repository root
+/.nojekyll
 /index.txt
 /404.html
 /404/
