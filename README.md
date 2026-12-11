@@ -50,7 +50,7 @@ npm run dev
 Open your browser and navigate to `http://localhost:3000` to view the website.
 
 To create the static site for deployment, run `npm run build`. The generated
-site, including `index.html`, is written to the `docs/` directory.
+site, including `index.html`, is written to the repository root.
 
 ## Contributing
 

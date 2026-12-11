@@ -14,3 +14,18 @@ pnpm-debug.log*
 
 *.tsbuildinfo
 .DS_Store
+
+# Static export generated in the repository root
+/index.txt
+/404.html
+/404/
+/404
+/_next/
+/__next.*.txt
+/_not-found/
+/about/
+/contact/
+/gallery/
+/impressum/
+/products/
+/services/
