@@ -1,15 +1,15 @@
 import Image from 'next/image';
 import Link from 'next/link';
-import exteriorPhoto from '../../images/galerie_außen.jpeg';
-import exteriorLightsPhoto from '../../images/galerie_außenlicht.jpg';
-import interiorOnePhoto from '../../images/galerie_innen1.jpeg';
-import interiorTwoPhoto from '../../images/galerie_innen2.jpeg';
-import interiorLightsPhoto from '../../images/galerie_wagen_innenraum.jpg';
-import trailerPhoto from '../../images/galerie_titel.png';
-import washAreaPhoto from '../../images/galerie_waschbecken.jpeg';
-import christmasPhoto from '../../images/galerie_weihnachten.png';
-import eventPhoto from '../../images/biertrailer.jpg';
-import mulledWinePhoto from '../../images/galerie_gluehwein_weihnachtsfeier.png';
+import exteriorPhoto from '../../images/optimized/galerie_außen.webp';
+import exteriorLightsPhoto from '../../images/optimized/galerie_außenlicht.webp';
+import interiorOnePhoto from '../../images/optimized/galerie_innen1.webp';
+import interiorTwoPhoto from '../../images/optimized/galerie_innen2.webp';
+import interiorLightsPhoto from '../../images/optimized/galerie_wagen_innenraum.webp';
+import trailerPhoto from '../../images/optimized/galerie_titel.webp';
+import washAreaPhoto from '../../images/optimized/galerie_waschbecken.webp';
+import christmasPhoto from '../../images/optimized/galerie_weihnachten.webp';
+import eventPhoto from '../../images/optimized/biertrailer.webp';
+import mulledWinePhoto from '../../images/optimized/galerie_gluehwein_weihnachtsfeier.webp';
 
 export const metadata = {
   title: 'Galerie',

@@ -1,7 +1,7 @@
 import Image from 'next/image';
 import { content } from '../../src/data/content';
-import facebookIcon from '../../images/facebook_icon.png';
-import instagramIcon from '../../images/insta (1).png';
+import facebookIcon from '../../images/optimized/facebook_icon.webp';
+import instagramIcon from '../../images/optimized/instagram.webp';
 
 export const metadata = {
   title: 'Impressum',

@@ -3,7 +3,7 @@
 import Image from 'next/image';
 import Link from 'next/link';
 import { usePathname } from 'next/navigation';
-import wheatLogo from '../../images/weizen.png';
+import wheatLogo from '../../images/optimized/weizen.webp';
 
 const links = [
   { href: '/', label: 'Startseite' },

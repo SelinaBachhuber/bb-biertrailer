@@ -5,6 +5,7 @@ import Footer from './components/Footer';
 import './globals.css';
 
 export const metadata: Metadata = {
+  metadataBase: new URL('https://selinabachhuber.github.io/bb-biertrailer_2.0/'),
   title: {
     default: "BB's Biertrailer | Ausschankwagen & mobile Zapfanlage mieten",
     template: "%s | BB's Biertrailer",

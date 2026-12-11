@@ -1,6 +1,6 @@
 import Image from 'next/image';
 import Link from 'next/link';
-import wheatLogo from '../../images/weizen.png';
+import wheatLogo from '../../images/optimized/weizen.webp';
 
 export default function Footer() {
   return (

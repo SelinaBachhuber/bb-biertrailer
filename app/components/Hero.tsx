@@ -1,6 +1,6 @@
 import Image from 'next/image';
 import Link from 'next/link';
-import trailerPhoto from '../../images/biertrailer.jpg';
+import trailerPhoto from '../../images/optimized/biertrailer.webp';
 
 export default function Hero() {
   return (
