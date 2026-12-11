@@ -9,6 +9,7 @@ import trailerPhoto from '../../images/galerie_titel.png';
 import washAreaPhoto from '../../images/galerie_waschbecken.jpeg';
 import christmasPhoto from '../../images/galerie_weihnachten.png';
 import eventPhoto from '../../images/biertrailer.jpg';
+import mulledWinePhoto from '../../images/gluehwein_weihnachtsfeier.png';
 
 export const metadata = {
   title: 'Galerie',
@@ -17,24 +18,19 @@ export const metadata = {
 
 const photos = [
   {
-    src: exteriorPhoto,
-    alt: 'Der Biertrailer bei einer Abendveranstaltung',
-    caption: 'Der Trailer im Abendlicht',
-  },
-  {
     src: trailerPhoto,
     alt: 'Seitenansicht des BB’s Biertrailers',
     caption: 'Der Biertrailer von außen',
   },
   {
-    src: interiorTwoPhoto,
-    alt: 'Zapfhähne, Gläser und Theke im Biertrailer',
-    caption: 'Bereit für den Ausschank',
+    src: exteriorPhoto,
+    alt: 'Der Biertrailer bei einer Abendveranstaltung',
+    caption: 'Der Trailer im Abendlicht',
   },
   {
-    src: christmasPhoto,
-    alt: 'Weihnachtlich dekorierter Biertrailer bei einer Veranstaltung',
-    caption: 'Auch bei besonderen Anlässen dabei',
+    src: exteriorLightsPhoto,
+    alt: 'Beleuchteter Ausschankbereich am Abend',
+    caption: 'Licht an, Fest beginnt',
   },
   {
     src: interiorOnePhoto,
@@ -42,14 +38,14 @@ const photos = [
     caption: 'Ein Blick in den Ausschank',
   },
   {
+    src: interiorTwoPhoto,
+    alt: 'Zapfhähne, Gläser und Theke im Biertrailer',
+    caption: 'Bereit für den Ausschank',
+  },
+  {
     src: interiorLightsPhoto,
     alt: 'Getränke und Beleuchtung im Inneren des Biertrailers',
     caption: 'Stimmung am Abend',
-  },
-  {
-    src: exteriorLightsPhoto,
-    alt: 'Beleuchteter Ausschankbereich am Abend',
-    caption: 'Licht an, Fest beginnt',
   },
   {
     src: washAreaPhoto,
@@ -60,6 +56,16 @@ const photos = [
     src: eventPhoto,
     alt: 'BB’s Biertrailer bei einem Abend-Event',
     caption: 'Der mobile Treffpunkt für dein Event',
+  },
+  {
+    src: christmasPhoto,
+    alt: 'Weihnachtlich dekorierter Biertrailer bei einer Veranstaltung',
+    caption: 'Auch bei besonderen Anlässen dabei',
+  },
+  {
+    src: mulledWinePhoto,
+    alt: 'Glühweinkocher bei einer Weihnachtsfeier',
+    caption: 'Glühwein bei der Weihnachtsfeier',
   },
 ];
 
