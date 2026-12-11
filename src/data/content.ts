@@ -5,6 +5,7 @@ export const content = {
     email: 'bb-biertrailer@mail.de',
     phone: '0151 55990636',
     phoneLink: '+4915155990636',
+    streetAddress: 'Fliederweg 1',
     address: '92345 Dietfurt an der Altmühl',
     country: 'Deutschland',
   },

@@ -24,6 +24,7 @@ export default function ImpressumPage() {
             <h2>{content.company.name}</h2>
             <p>
               Inhaber: {content.company.owner}<br />
+              {content.company.streetAddress}<br />
               {content.company.address}<br />
               {content.company.country}
             </p>
@@ -31,10 +32,6 @@ export default function ImpressumPage() {
             <p>
               Telefon: <a className="contact-link" href={`tel:${content.company.phoneLink}`}>{content.company.phone}</a><br />
               E-Mail: <a className="contact-link" href={`mailto:${content.company.email}`}>{content.company.email}</a>
-            </p>
-            <p>
-              Hinweis: Für ein vollständiges Impressum ist noch die vollständige
-              ladungsfähige Anschrift zu ergänzen.
             </p>
             <div className="imprint-social-links" aria-label="Social Media">
               <a
