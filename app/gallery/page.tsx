@@ -9,7 +9,7 @@ import trailerPhoto from '../../images/galerie_titel.png';
 import washAreaPhoto from '../../images/galerie_waschbecken.jpeg';
 import christmasPhoto from '../../images/galerie_weihnachten.png';
 import eventPhoto from '../../images/biertrailer.jpg';
-import mulledWinePhoto from '../../images/gluehwein_weihnachtsfeier.png';
+import mulledWinePhoto from '../../images/galerie_gluehwein_weihnachtsfeier.png';
 
 export const metadata = {
   title: 'Galerie',
